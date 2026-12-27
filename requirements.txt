@@ -1,0 +1,5 @@
+PIL
+customtkinter
+pymupdf
+win32print
+win32ui
